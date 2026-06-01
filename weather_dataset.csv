@@ -1,0 +1,518 @@
+Record_ID,Date_Time,Location,Temperature,Humidity,Wind_Speed,Condition
+404,17-01-2024,Bengaluru,30,42,11,Sunny
+194,09-01-2024,Bengaluru,29,68,0,Partly Cloudy
+301,13-01-2024,Vijayawada,32,54,17,Cloudy
+477,20-01-2024,Chennai,33,55,9,Sunny
+282,12-01-2024,Hyderabad,19,55,3,Cloudy
+156,07-01-2024,Visakhapatnam,33,62,16,Partly Cloudy
+1,01-01-2024,Bengaluru,24,63,6,Partly Cloudy
+70,03-01-2024,Visakhapatnam,21,61,6,Sunny
+196,09-01-2024,Vijayawada,29,49,17,Rainy
+269,12-01-2024,Bengaluru,38,41,8,Rainy
+74,04-01-2024,Hyderabad,37,47,9,Sunny
+132,06-01-2024,Chennai,27,34,6,Cloudy
+398,17-01-2024,Bengaluru,20,47,17,Partly Cloudy
+45,02-01-2024,Bengaluru,38,52,7,Rainy
+255,11-01-2024,Bengaluru,40,77,17,Partly Cloudy
+244,11-01-2024,Bengaluru,31,53,5,Rainy
+415,18-01-2024,Vijayawada,38,63,4,Sunny
+260,11-01-2024,Vijayawada,31,32,4,Cloudy
+42,02-01-2024,Chennai,20,42,10,Partly Cloudy
+246,11-01-2024,Hyderabad,34,63,10,Partly Cloudy
+309,13-01-2024,Vijayawada,24,85,17,Cloudy
+326,14-01-2024,Chennai,29,62,18,Partly Cloudy
+148,07-01-2024,Bengaluru,29,57,7,Partly Cloudy
+259,11-01-2024,Bengaluru,30,61,1,Sunny
+277,12-01-2024,Visakhapatnam,45,42,8,Partly Cloudy
+57,03-01-2024,Vijayawada,31,86,9,Rainy
+421,18-01-2024,Hyderabad,19,76,7,Rainy
+377,16-01-2024,Chennai,39,67,14,Sunny
+491,21-01-2024,Chennai,39,42,3,Sunny
+385,17-01-2024,Visakhapatnam,24,34,10,Rainy
+204,09-01-2024,Hyderabad,31,62,7,Sunny
+471,20-01-2024,Bengaluru,39,48,10,Partly Cloudy
+497,21-01-2024,Bengaluru,38,61,8,Partly Cloudy
+14,01-01-2024,Vijayawada,34,72,7,Partly Cloudy
+178,08-01-2024,Bengaluru,30,63,15,Sunny
+15,01-01-2024,Chennai,38,84,16,Rainy
+169,08-01-2024,Chennai,20,79,1,Rainy
+346,15-01-2024,Hyderabad,27,38,17,Cloudy
+348,15-01-2024,Bengaluru,37,62,7,Cloudy
+135,06-01-2024,Hyderabad,32,63,17,Partly Cloudy
+183,08-01-2024,Visakhapatnam,32,72,12,Cloudy
+251,11-01-2024,Visakhapatnam,38,77,14,Sunny
+166,07-01-2024,Bengaluru,31,64,7,Rainy
+73,04-01-2024,Vijayawada,23,37,6,Cloudy
+17,01-01-2024,Chennai,36,44,17,Cloudy
+302,13-01-2024,Vijayawada,29,90,10,Cloudy
+205,09-01-2024,Bengaluru,32,72,13,Partly Cloudy
+389,17-01-2024,Vijayawada,34,77,4,Sunny
+453,19-01-2024,Bengaluru,19,93,7,Cloudy
+370,16-01-2024,Bengaluru,38,58,0,Rainy
+493,21-01-2024,Visakhapatnam,31,32,14,Rainy
+454,19-01-2024,Bengaluru,18,47,10,Partly Cloudy
+216,09-01-2024,Visakhapatnam,27,45,9,Partly Cloudy
+271,12-01-2024,Hyderabad,24,65,15,Partly Cloudy
+395,17-01-2024,Vijayawada,31,72,17,Cloudy
+466,20-01-2024,Vijayawada,27,58,15,Partly Cloudy
+54,03-01-2024,Chennai,34,52,14,Cloudy
+332,14-01-2024,Visakhapatnam,29,43,17,Cloudy
+226,10-01-2024,Vijayawada,36,85,7,Partly Cloudy
+432,18-01-2024,Chennai,24,89,9,Sunny
+288,12-01-2024,Hyderabad,29,82,3,Rainy
+58,03-01-2024,Visakhapatnam,32,64,9,Partly Cloudy
+397,17-01-2024,Hyderabad,37,88,1,Cloudy
+127,06-01-2024,Chennai,20,62,2,Partly Cloudy
+492,21-01-2024,Vijayawada,21,84,1,Rainy
+422,18-01-2024,Chennai,29,87,4,Cloudy
+279,12-01-2024,Hyderabad,23,81,7,Cloudy
+191,08-01-2024,Chennai,19,44,6,Rainy
+252,11-01-2024,Vijayawada,31,72,18,Sunny
+206,09-01-2024,Bengaluru,29,89,16,Partly Cloudy
+107,05-01-2024,Chennai,28,52,0,Sunny
+88,04-01-2024,Chennai,22,34,7,Rainy
+463,20-01-2024,Vijayawada,19,63,0,Partly Cloudy
+425,18-01-2024,Bengaluru,6,31,15,Sunny
+18,01-01-2024,Vijayawada,29,61,9,Sunny
+305,13-01-2024,Chennai,20,62,7,Sunny
+459,20-01-2024,Hyderabad,30,57,7,Rainy
+307,13-01-2024,Hyderabad,31,62,15,Rainy
+396,17-01-2024,Hyderabad,20,53,14,Partly Cloudy
+321,14-01-2024,Vijayawada,22,36,6,Cloudy
+49,03-01-2024,Hyderabad,32,48,8,Rainy
+7,01-01-2024,Hyderabad,33,80,11,Partly Cloudy
+121,06-01-2024,Visakhapatnam,29,40,11,Partly Cloudy
+83,04-01-2024,Chennai,24,45,12,Partly Cloudy
+442,19-01-2024,Vijayawada,37,33,2,Partly Cloudy
+2,01-01-2024,Chennai,30,93,10,Partly Cloudy
+478,20-01-2024,Bengaluru,23,91,6,Cloudy
+461,20-01-2024,Chennai,38,37,6,Rainy
+430,18-01-2024,Visakhapatnam,29,93,13,Rainy
+303,13-01-2024,Bengaluru,19,83,10,Cloudy
+401,17-01-2024,Hyderabad,39,48,6,Partly Cloudy
+154,07-01-2024,Bengaluru,21,62,6,Cloudy
+47,02-01-2024,Vijayawada,34,75,10,Partly Cloudy
+105,05-01-2024,Chennai,39,73,1,Partly Cloudy
+9,01-01-2024,Chennai,26,83,4,Partly Cloudy
+446,19-01-2024,Visakhapatnam,18,75,12,Rainy
+153,07-01-2024,Hyderabad,37,63,11,Partly Cloudy
+410,18-01-2024,Vijayawada,24,62,14,Sunny
+253,11-01-2024,Vijayawada,35,82,18,Rainy
+465,20-01-2024,Bengaluru,29,89,8,Partly Cloudy
+81,04-01-2024,Chennai,38,62,3,Partly Cloudy
+460,20-01-2024,Vijayawada,30,80,2,Partly Cloudy
+306,13-01-2024,Hyderabad,31,86,10,Rainy
+137,06-01-2024,Hyderabad,29,62,13,Partly Cloudy
+96,04-01-2024,Vijayawada,29,58,13,Rainy
+296,13-01-2024,Visakhapatnam,38,61,9,Cloudy
+117,05-01-2024,Chennai,29,80,12,Partly Cloudy
+319,14-01-2024,Hyderabad,29,43,4,Sunny
+475,20-01-2024,Visakhapatnam,38,44,7,Sunny
+140,06-01-2024,Visakhapatnam,23,54,12,Sunny
+71,03-01-2024,Bengaluru,38,47,12,Partly Cloudy
+146,07-01-2024,Bengaluru,29,76,17,Rainy
+298,13-01-2024,Hyderabad,29,88,0,Rainy
+418,18-01-2024,Vijayawada,22,63,3,Rainy
+106,05-01-2024,Hyderabad,22,92,2,Sunny
+407,17-01-2024,Bengaluru,39,37,7,Partly Cloudy
+484,21-01-2024,Hyderabad,35,82,14,Cloudy
+449,19-01-2024,Bengaluru,22,44,10,Rainy
+76,04-01-2024,Visakhapatnam,29,78,9,Rainy
+179,08-01-2024,Hyderabad,23,42,12,Rainy
+103,05-01-2024,Vijayawada,29,40,16,Sunny
+433,19-01-2024,Bengaluru,36,68,10,Rainy
+36,02-01-2024,Visakhapatnam,40,45,7,Partly Cloudy
+352,15-01-2024,Bengaluru,34,81,9,Cloudy
+408,17-01-2024,Vijayawada,27,71,16,Partly Cloudy
+125,06-01-2024,Visakhapatnam,34,58,10,Partly Cloudy
+261,11-01-2024,Chennai,27,58,15,Rainy
+66,03-01-2024,Hyderabad,40,49,16,Partly Cloudy
+351,15-01-2024,Bengaluru,29,94,4,Partly Cloudy
+124,06-01-2024,Hyderabad,32,87,15,Sunny
+276,12-01-2024,Bengaluru,27,62,17,Cloudy
+111,05-01-2024,Hyderabad,27,72,11,Sunny
+157,07-01-2024,Hyderabad,37,31,3,Rainy
+37,02-01-2024,Hyderabad,32,40,16,Partly Cloudy
+283,12-01-2024,Vijayawada,35,90,12,Sunny
+435,19-01-2024,Vijayawada,35,32,17,Sunny
+431,18-01-2024,Chennai,22,52,1,Sunny
+227,10-01-2024,Visakhapatnam,39,77,15,Cloudy
+343,15-01-2024,Hyderabad,37,62,7,Cloudy
+423,18-01-2024,Bengaluru,29,75,16,Partly Cloudy
+184,08-01-2024,Hyderabad,24,72,10,Rainy
+464,20-01-2024,Hyderabad,25,50,7,Cloudy
+337,15-01-2024,Bengaluru,33,33,9,Sunny
+414,18-01-2024,Chennai,35,67,16,Rainy
+93,04-01-2024,Visakhapatnam,39,65,7,Rainy
+429,18-01-2024,Bengaluru,27,80,12,Sunny
+27,02-01-2024,Visakhapatnam,40,87,11,Sunny
+406,17-01-2024,Chennai,28,92,6,Rainy
+62,03-01-2024,Chennai,37,95,14,Cloudy
+28,02-01-2024,Visakhapatnam,27,30,8,Partly Cloudy
+447,19-01-2024,Visakhapatnam,34,67,2,Partly Cloudy
+19,01-01-2024,Chennai,18,62,5,Partly Cloudy
+170,08-01-2024,Bengaluru,25,64,6,Partly Cloudy
+61,03-01-2024,Bengaluru,37,92,2,Rainy
+287,12-01-2024,Bengaluru,31,85,17,Rainy
+152,07-01-2024,Hyderabad,29,47,4,Partly Cloudy
+424,18-01-2024,Chennai,30,91,16,Sunny
+214,09-01-2024,Hyderabad,26,91,3,Cloudy
+133,06-01-2024,Vijayawada,29,60,1,Sunny
+448,19-01-2024,Bengaluru,29,71,0,Partly Cloudy
+366,16-01-2024,Visakhapatnam,21,82,5,Rainy
+220,10-01-2024,Chennai,25,86,1,Sunny
+247,11-01-2024,Hyderabad,29,70,15,Rainy
+402,17-01-2024,Chennai,29,67,17,Rainy
+392,17-01-2024,Hyderabad,19,55,15,Sunny
+248,11-01-2024,Chennai,31,43,11,Sunny
+82,04-01-2024,Vijayawada,29,37,4,Cloudy
+217,10-01-2024,Chennai,39,62,16,Partly Cloudy
+439,19-01-2024,Hyderabad,33,71,5,Partly Cloudy
+109,05-01-2024,Chennai,37,87,18,Sunny
+32,02-01-2024,Hyderabad,33,88,14,Sunny
+174,08-01-2024,Vijayawada,36,72,12,Sunny
+419,18-01-2024,Bengaluru,27,66,7,Partly Cloudy
+87,04-01-2024,Bengaluru,38,54,9,Sunny
+280,12-01-2024,Vijayawada,36,59,11,Partly Cloudy
+349,15-01-2024,Hyderabad,32,62,10,Cloudy
+38,02-01-2024,Bengaluru,19,30,2,Cloudy
+196,09-01-2024,Vijayawada,29,49,17,Rainy
+21,01-01-2024,Chennai,29,78,7,Cloudy
+495,21-01-2024,Bengaluru,29,62,17,Rainy
+356,15-01-2024,Visakhapatnam,31,56,9,Cloudy
+265,12-01-2024,Bengaluru,37,50,10,Partly Cloudy
+16,01-01-2024,Bengaluru,24,53,15,Cloudy
+119,05-01-2024,Vijayawada,20,59,6,Partly Cloudy
+456,19-01-2024,Bengaluru,31,76,3,Cloudy
+266,12-01-2024,Hyderabad,29,74,5,Partly Cloudy
+315,14-01-2024,Vijayawada,28,61,17,Cloudy
+257,11-01-2024,Chennai,38,72,7,Rainy
+232,10-01-2024,Visakhapatnam,29,36,14,Sunny
+8,01-01-2024,Visakhapatnam,29,72,18,Partly Cloudy
+482,21-01-2024,Chennai,39,34,14,Partly Cloudy
+336,14-01-2024,Chennai,37,46,11,Rainy
+500,21-01-2024,Chennai,28,59,9,Sunny
+91,04-01-2024,Chennai,30,62,13,Sunny
+48,02-01-2024,Chennai,20,55,18,Sunny
+409,18-01-2024,Chennai,29,47,5,Cloudy
+297,13-01-2024,Visakhapatnam,29,35,1,Rainy
+162,07-01-2024,Chennai,28,81,3,Partly Cloudy
+399,17-01-2024,Chennai,25,34,13,Cloudy
+455,19-01-2024,Visakhapatnam,40,37,2,Rainy
+249,11-01-2024,Visakhapatnam,31,62,3,Rainy
+313,14-01-2024,Visakhapatnam,34,87,5,Sunny
+365,16-01-2024,Vijayawada,34,83,3,Partly Cloudy
+139,06-01-2024,Bengaluru,35,41,6,Rainy
+110,05-01-2024,Visakhapatnam,29,46,18,Partly Cloudy
+330,14-01-2024,Bengaluru,20,56,8,Sunny
+382,16-01-2024,Visakhapatnam,21,94,4,Sunny
+186,08-01-2024,Bengaluru,26,88,15,Rainy
+59,03-01-2024,Hyderabad,29,49,4,Rainy
+289,13-01-2024,Chennai,29,63,12,Cloudy
+175,08-01-2024,Chennai,23,35,3,Cloudy
+467,20-01-2024,Chennai,25,80,2,Sunny
+195,09-01-2024,Bengaluru,24,66,14,Partly Cloudy
+489,21-01-2024,Vijayawada,19,86,17,Partly Cloudy
+118,05-01-2024,Vijayawada,38,83,9,Sunny
+211,09-01-2024,Vijayawada,20,35,12,Sunny
+304,13-01-2024,Visakhapatnam,28,87,9,Partly Cloudy
+225,10-01-2024,Visakhapatnam,37,43,11,Rainy
+200,09-01-2024,Bengaluru,33,72,16,Cloudy
+222,10-01-2024,Bengaluru,29,58,12,Rainy
+344,15-01-2024,Chennai,18,81,4,Partly Cloudy
+275,12-01-2024,Bengaluru,40,82,4,Sunny
+361,16-01-2024,Vijayawada,39,74,13,Sunny
+94,04-01-2024,Hyderabad,29,46,5,Rainy
+322,14-01-2024,Bengaluru,37,58,9,Partly Cloudy
+6,01-01-2024,Hyderabad,29,91,13,Sunny
+160,07-01-2024,Vijayawada,37,75,1,Rainy
+150,07-01-2024,Vijayawada,32,84,7,Cloudy
+218,10-01-2024,Hyderabad,30,73,15,Rainy
+4,01-01-2024,Visakhapatnam,26,34,13,Cloudy
+462,20-01-2024,Chennai,32,79,6,Partly Cloudy
+331,14-01-2024,Hyderabad,21,93,7,Sunny
+494,21-01-2024,Vijayawada,27,37,10,Cloudy
+185,08-01-2024,Chennai,30,77,2,Partly Cloudy
+479,20-01-2024,Hyderabad,20,49,16,Sunny
+84,04-01-2024,Bengaluru,37,53,16,Sunny
+100,05-01-2024,Visakhapatnam,27,61,3,Partly Cloudy
+312,13-01-2024,Bengaluru,27,57,14,Cloudy
+318,14-01-2024,Bengaluru,29,92,9,Cloudy
+350,15-01-2024,Chennai,29,48,15,Cloudy
+51,03-01-2024,Visakhapatnam,33,50,17,Cloudy
+468,20-01-2024,Hyderabad,29,62,1,Partly Cloudy
+243,11-01-2024,Chennai,28,49,16,Partly Cloudy
+97,05-01-2024,Hyderabad,26,62,18,Sunny
+295,13-01-2024,Visakhapatnam,26,38,7,Cloudy
+436,19-01-2024,Vijayawada,40,52,4,Partly Cloudy
+426,18-01-2024,Bengaluru,32,54,12,Rainy
+113,05-01-2024,Bengaluru,19,53,6,Partly Cloudy
+473,20-01-2024,Vijayawada,20,58,15,Cloudy
+230,10-01-2024,Vijayawada,19,90,10,Partly Cloudy
+201,09-01-2024,Vijayawada,33,73,13,Cloudy
+320,14-01-2024,Chennai,21,37,7,Sunny
+339,15-01-2024,Vijayawada,32,35,4,Rainy
+187,08-01-2024,Hyderabad,19,55,5,Partly Cloudy
+188,08-01-2024,Visakhapatnam,37,61,17,Sunny
+487,21-01-2024,Chennai,20,74,12,Sunny
+317,14-01-2024,Hyderabad,20,62,17,Partly Cloudy
+403,17-01-2024,Hyderabad,30,62,3,Sunny
+143,06-01-2024,Chennai,31,92,16,Rainy
+469,20-01-2024,Chennai,29,78,4,Partly Cloudy
+386,17-01-2024,Bengaluru,24,69,13,Cloudy
+334,14-01-2024,Vijayawada,29,48,11,Sunny
+101,05-01-2024,Visakhapatnam,26,35,2,Sunny
+29,02-01-2024,Hyderabad,36,49,17,Rainy
+393,17-01-2024,Vijayawada,19,62,0,Sunny
+239,10-01-2024,Bengaluru,22,50,1,Cloudy
+423,18-01-2024,Bengaluru,29,75,16,Partly Cloudy
+210,09-01-2024,Hyderabad,32,89,17,Partly Cloudy
+372,16-01-2024,Hyderabad,24,86,12,Rainy
+41,02-01-2024,Bengaluru,31,84,11,Cloudy
+359,15-01-2024,Visakhapatnam,30,38,1,Rainy
+364,16-01-2024,Chennai,21,52,2,Sunny
+233,10-01-2024,Hyderabad,38,93,10,Sunny
+39,02-01-2024,Visakhapatnam,34,80,10,Partly Cloudy
+202,09-01-2024,Chennai,22,58,3,Cloudy
+78,04-01-2024,Bengaluru,21,62,0,Rainy
+416,18-01-2024,Vijayawada,35,62,9,Partly Cloudy
+60,03-01-2024,Visakhapatnam,38,44,12,Cloudy
+420,18-01-2024,Hyderabad,34,62,10,Rainy
+413,18-01-2024,Hyderabad,30,36,5,Rainy
+309,13-01-2024,Vijayawada,24,85,17,Cloudy
+231,10-01-2024,Chennai,26,62,6,Cloudy
+308,13-01-2024,Bengaluru,26,70,16,Partly Cloudy
+13,01-01-2024,Chennai,28,37,11,Partly Cloudy
+250,11-01-2024,Chennai,38,62,6,Sunny
+237,10-01-2024,Hyderabad,28,60,11,Sunny
+264,11-01-2024,Vijayawada,30,91,10,Partly Cloudy
+52,03-01-2024,Vijayawada,30,68,3,Rainy
+291,13-01-2024,Vijayawada,19,62,15,Partly Cloudy
+142,06-01-2024,Chennai,28,56,3,Partly Cloudy
+290,13-01-2024,Vijayawada,34,83,6,Partly Cloudy
+122,06-01-2024,Vijayawada,25,70,7,Sunny
+470,20-01-2024,Vijayawada,20,83,15,Partly Cloudy
+274,12-01-2024,Visakhapatnam,29,86,5,Partly Cloudy
+323,14-01-2024,Visakhapatnam,40,37,16,Sunny
+99,05-01-2024,Chennai,21,32,6,Cloudy
+284,12-01-2024,Chennai,27,33,15,Rainy
+33,02-01-2024,Hyderabad,20,56,0,Rainy
+98,05-01-2024,Vijayawada,32,93,12,Cloudy
+55,03-01-2024,Visakhapatnam,29,57,8,Cloudy
+405,17-01-2024,Vijayawada,29,62,15,Cloudy
+324,14-01-2024,Visakhapatnam,39,67,5,Rainy
+443,19-01-2024,Bengaluru,30,63,8,Partly Cloudy
+496,21-01-2024,Visakhapatnam,32,76,12,Partly Cloudy
+445,19-01-2024,Hyderabad,29,76,10,Cloudy
+369,16-01-2024,Bengaluru,23,94,3,Rainy
+158,07-01-2024,Hyderabad,29,61,9,Rainy
+347,15-01-2024,Vijayawada,31,94,9,Rainy
+64,03-01-2024,Visakhapatnam,31,79,5,Sunny
+72,03-01-2024,Chennai,19,36,5,Cloudy
+390,17-01-2024,Chennai,29,35,1,Partly Cloudy
+176,08-01-2024,Vijayawada,27,62,8,Rainy
+115,05-01-2024,Vijayawada,35,33,11,Sunny
+80,04-01-2024,Hyderabad,29,94,5,Sunny
+472,20-01-2024,Chennai,35,93,15,Sunny
+328,14-01-2024,Vijayawada,36,74,17,Partly Cloudy
+151,07-01-2024,Chennai,19,73,14,Sunny
+44,02-01-2024,Visakhapatnam,35,42,14,Cloudy
+114,05-01-2024,Visakhapatnam,21,81,3,Partly Cloudy
+86,04-01-2024,Hyderabad,25,81,6,Rainy
+235,10-01-2024,Bengaluru,35,58,17,Sunny
+371,16-01-2024,Vijayawada,19,76,6,Partly Cloudy
+490,21-01-2024,Vijayawada,18,57,7,Partly Cloudy
+120,05-01-2024,Hyderabad,28,76,9,Partly Cloudy
+131,06-01-2024,Visakhapatnam,39,63,4,Cloudy
+498,21-01-2024,Bengaluru,33,56,10,Partly Cloudy
+157,07-01-2024,Hyderabad,37,31,3,Rainy
+190,08-01-2024,Chennai,39,86,12,Rainy
+145,07-01-2024,Hyderabad,20,91,8,Partly Cloudy
+488,21-01-2024,Chennai,18,75,12,Partly Cloudy
+263,11-01-2024,Chennai,28,62,12,Sunny
+474,20-01-2024,Chennai,31,38,2,Cloudy
+102,05-01-2024,Hyderabad,21,57,17,Rainy
+164,07-01-2024,Hyderabad,33,75,7,Sunny
+412,18-01-2024,Hyderabad,24,73,11,Rainy
+161,07-01-2024,Bengaluru,39,65,10,Cloudy
+116,05-01-2024,Chennai,22,71,17,Rainy
+480,20-01-2024,Bengaluru,20,49,9,Cloudy
+129,06-01-2024,Visakhapatnam,25,36,3,Partly Cloudy
+486,21-01-2024,Visakhapatnam,29,32,10,Partly Cloudy
+95,04-01-2024,Chennai,38,79,10,Partly Cloudy
+40,02-01-2024,Visakhapatnam,33,94,8,Rainy
+75,04-01-2024,Hyderabad,25,56,5,Cloudy
+67,03-01-2024,Hyderabad,36,86,17,Sunny
+43,02-01-2024,Hyderabad,12,80,12,Sunny
+90,04-01-2024,Chennai,36,53,17,Rainy
+167,07-01-2024,Visakhapatnam,21,92,8,Sunny
+499,21-01-2024,Hyderabad,23,62,11,Sunny
+338,15-01-2024,Vijayawada,22,39,7,Rainy
+141,06-01-2024,Visakhapatnam,31,62,16,Sunny
+427,18-01-2024,Chennai,23,73,7,Rainy
+25,02-01-2024,Visakhapatnam,26,62,12,Partly Cloudy
+345,15-01-2024,Visakhapatnam,20,62,7,Sunny
+292,13-01-2024,Chennai,34,85,4,Partly Cloudy
+35,02-01-2024,Vijayawada,35,55,17,Sunny
+46,02-01-2024,Chennai,29,70,6,Rainy
+85,04-01-2024,Bengaluru,29,39,15,Cloudy
+238,10-01-2024,Chennai,20,38,5,Rainy
+193,09-01-2024,Bengaluru,22,57,4,Cloudy
+34,02-01-2024,Bengaluru,29,58,15,Partly Cloudy
+20,01-01-2024,Vijayawada,34,54,16,Rainy
+149,07-01-2024,Visakhapatnam,31,91,2,Partly Cloudy
+50,03-01-2024,Bengaluru,36,91,2,Rainy
+254,11-01-2024,Chennai,35,70,17,Rainy
+88,04-01-2024,Chennai,22,34,7,Rainy
+182,08-01-2024,Vijayawada,29,51,9,Partly Cloudy
+38,02-01-2024,Bengaluru,19,30,2,Cloudy
+299,13-01-2024,Chennai,22,33,16,Rainy
+483,21-01-2024,Bengaluru,19,62,15,Sunny
+155,07-01-2024,Visakhapatnam,18,62,15,Partly Cloudy
+360,15-01-2024,Chennai,29,42,6,Rainy
+197,09-01-2024,Bengaluru,34,82,17,Rainy
+387,17-01-2024,Visakhapatnam,28,35,13,Partly Cloudy
+43,02-01-2024,Hyderabad,24,80,12,Sunny
+452,19-01-2024,Bengaluru,34,41,7,Sunny
+277,12-01-2024,Visakhapatnam,20,42,8,Partly Cloudy
+325,14-01-2024,Chennai,26,62,13,Partly Cloudy
+134,06-01-2024,Hyderabad,22,49,6,Sunny
+92,04-01-2024,Chennai,22,76,11,Cloudy
+199,09-01-2024,Chennai,29,47,12,Partly Cloudy
+12,01-01-2024,Vijayawada,27,51,4,Cloudy
+213,09-01-2024,Vijayawada,19,64,7,Sunny
+437,19-01-2024,Vijayawada,39,71,17,Cloudy
+373,16-01-2024,Hyderabad,21,93,3,Partly Cloudy
+147,07-01-2024,Hyderabad,40,32,15,Sunny
+357,15-01-2024,Vijayawada,19,43,6,Sunny
+65,03-01-2024,Bengaluru,24,78,3,Sunny
+229,10-01-2024,Hyderabad,38,62,8,Rainy
+262,11-01-2024,Bengaluru,24,92,11,Partly Cloudy
+221,10-01-2024,Visakhapatnam,26,91,12,Cloudy
+192,08-01-2024,Bengaluru,22,71,11,Sunny
+287,12-01-2024,Bengaluru,31,85,17,Rainy
+212,09-01-2024,Vijayawada,19,34,13,Partly Cloudy
+215,09-01-2024,Vijayawada,35,93,12,Sunny
+400,17-01-2024,Visakhapatnam,36,39,12,Rainy
+10,01-01-2024,Chennai,36,62,14,Cloudy
+300,13-01-2024,Chennai,21,85,8,Cloudy
+394,17-01-2024,Visakhapatnam,24,62,10,Sunny
+356,15-01-2024,Visakhapatnam,31,56,9,Cloudy
+168,07-01-2024,Vijayawada,36,50,15,Partly Cloudy
+154,07-01-2024,Bengaluru,21,62,6,Cloudy
+362,16-01-2024,Bengaluru,23,75,3,Sunny
+335,14-01-2024,Vijayawada,29,84,8,Cloudy
+388,17-01-2024,Visakhapatnam,27,53,1,Rainy
+3,01-01-2024,Hyderabad,21,30,4,Cloudy
+209,09-01-2024,Visakhapatnam,29,51,8,Sunny
+189,08-01-2024,Vijayawada,28,85,3,Rainy
+236,10-01-2024,Visakhapatnam,34,86,0,Rainy
+69,03-01-2024,Vijayawada,35,82,5,Cloudy
+314,14-01-2024,Visakhapatnam,30,62,15,Partly Cloudy
+207,09-01-2024,Hyderabad,20,33,10,Cloudy
+108,05-01-2024,Visakhapatnam,22,63,17,Sunny
+383,16-01-2024,Vijayawada,27,88,18,Partly Cloudy
+172,08-01-2024,Hyderabad,32,50,9,Cloudy
+240,10-01-2024,Vijayawada,20,62,12,Cloudy
+308,13-01-2024,Bengaluru,26,70,16,Partly Cloudy
+163,07-01-2024,Vijayawada,39,62,3,Rainy
+144,06-01-2024,Bengaluru,25,94,13,Cloudy
+256,11-01-2024,Chennai,33,65,8,Partly Cloudy
+136,06-01-2024,Visakhapatnam,19,56,0,Sunny
+311,13-01-2024,Visakhapatnam,38,37,13,Partly Cloudy
+285,12-01-2024,Bengaluru,22,62,3,Partly Cloudy
+440,19-01-2024,Vijayawada,33,60,4,Partly Cloudy
+208,09-01-2024,Bengaluru,28,78,14,Partly Cloudy
+438,19-01-2024,Vijayawada,25,74,7,Rainy
+316,14-01-2024,Chennai,28,47,10,Cloudy
+354,15-01-2024,Hyderabad,23,31,13,Partly Cloudy
+258,11-01-2024,Hyderabad,20,51,9,Partly Cloudy
+411,18-01-2024,Chennai,28,50,14,Rainy
+273,12-01-2024,Chennai,23,61,7,Partly Cloudy
+130,06-01-2024,Vijayawada,31,59,7,Rainy
+329,14-01-2024,Visakhapatnam,38,68,4,Sunny
+342,15-01-2024,Vijayawada,28,76,11,Rainy
+428,18-01-2024,Hyderabad,21,59,4,Rainy
+294,13-01-2024,Vijayawada,20,58,17,Rainy
+93,04-01-2024,Visakhapatnam,39,65,7,Rainy
+441,19-01-2024,Visakhapatnam,36,40,8,Partly Cloudy
+376,16-01-2024,Vijayawada,25,62,16,Partly Cloudy
+380,16-01-2024,Visakhapatnam,30,39,12,Cloudy
+171,08-01-2024,Hyderabad,30,35,1,Sunny
+23,01-01-2024,Visakhapatnam,31,35,3,Rainy
+367,16-01-2024,Vijayawada,18,66,9,Cloudy
+384,16-01-2024,Chennai,30,62,9,Partly Cloudy
+278,12-01-2024,Vijayawada,24,76,6,Cloudy
+63,03-01-2024,Bengaluru,32,66,6,Cloudy
+31,02-01-2024,Visakhapatnam,31,86,8,Cloudy
+123,06-01-2024,Vijayawada,35,87,17,Cloudy
+159,07-01-2024,Chennai,27,47,4,Partly Cloudy
+53,03-01-2024,Hyderabad,37,58,11,Cloudy
+94,04-01-2024,Hyderabad,29,46,5,Rainy
+340,15-01-2024,Vijayawada,30,52,13,Cloudy
+11,01-01-2024,Visakhapatnam,19,62,16,Rainy
+268,12-01-2024,Visakhapatnam,40,43,0,Cloudy
+481,21-01-2024,Hyderabad,18,62,18,Rainy
+173,08-01-2024,Chennai,28,71,7,Cloudy
+358,15-01-2024,Hyderabad,27,62,9,Cloudy
+79,04-01-2024,Hyderabad,25,86,6,Rainy
+245,11-01-2024,Hyderabad,22,39,2,Partly Cloudy
+375,16-01-2024,Hyderabad,21,37,2,Partly Cloudy
+128,06-01-2024,Hyderabad,37,46,13,Partly Cloudy
+112,05-01-2024,Vijayawada,24,41,2,Cloudy
+333,14-01-2024,Hyderabad,39,63,16,Cloudy
+355,15-01-2024,Bengaluru,32,63,15,Cloudy
+126,06-01-2024,Vijayawada,22,48,15,Cloudy
+457,20-01-2024,Hyderabad,18,65,3,Cloudy
+241,11-01-2024,Bengaluru,38,75,15,Rainy
+26,02-01-2024,Visakhapatnam,39,76,3,Cloudy
+198,09-01-2024,Bengaluru,22,63,11,Cloudy
+281,12-01-2024,Chennai,29,84,10,Sunny
+165,07-01-2024,Bengaluru,35,84,17,Sunny
+24,01-01-2024,Hyderabad,14,52,16,Sunny
+327,14-01-2024,Hyderabad,33,71,9,Rainy
+272,12-01-2024,Visakhapatnam,32,52,2,Cloudy
+267,12-01-2024,Vijayawada,24,62,9,Cloudy
+82,04-01-2024,Vijayawada,29,37,4,Cloudy
+434,19-01-2024,Vijayawada,21,62,14,Sunny
+56,03-01-2024,Vijayawada,40,79,15,Partly Cloudy
+485,21-01-2024,Bengaluru,30,30,16,Partly Cloudy
+219,10-01-2024,Chennai,28,72,10,Cloudy
+286,12-01-2024,Chennai,33,87,11,Sunny
+203,09-01-2024,Chennai,33,58,13,Sunny
+293,13-01-2024,Visakhapatnam,29,79,15,Rainy
+223,10-01-2024,Visakhapatnam,28,62,13,Partly Cloudy
+30,02-01-2024,Chennai,40,79,8,Cloudy
+68,03-01-2024,Vijayawada,29,52,2,Partly Cloudy
+104,05-01-2024,Chennai,20,62,17,Cloudy
+391,17-01-2024,Visakhapatnam,32,58,2,Partly Cloudy
+5,01-01-2024,Bengaluru,20,85,10,Rainy
+341,15-01-2024,Hyderabad,19,57,11,Cloudy
+353,15-01-2024,Bengaluru,29,30,5,Cloudy
+180,08-01-2024,Hyderabad,29,62,9,Sunny
+228,10-01-2024,Hyderabad,25,91,6,Cloudy
+484,21-01-2024,Hyderabad,35,82,14,Cloudy
+379,16-01-2024,Chennai,37,67,18,Sunny
+242,11-01-2024,Chennai,34,72,12,Cloudy
+458,20-01-2024,Chennai,28,62,7,Sunny
+444,19-01-2024,Hyderabad,33,62,1,Cloudy
+310,13-01-2024,Chennai,25,83,11,Rainy
+450,19-01-2024,Bengaluru,37,40,7,Cloudy
+374,16-01-2024,Hyderabad,32,43,12,Cloudy
+234,10-01-2024,Hyderabad,25,39,5,Sunny
+378,16-01-2024,Hyderabad,38,30,17,Rainy
+363,16-01-2024,Chennai,22,46,9,Partly Cloudy
+417,18-01-2024,Chennai,30,57,2,Rainy
+368,16-01-2024,Hyderabad,18,49,9,Rainy
+177,08-01-2024,Hyderabad,36,34,16,Partly Cloudy
+270,12-01-2024,Vijayawada,25,49,10,Rainy
+138,06-01-2024,Visakhapatnam,40,64,6,Sunny
+224,10-01-2024,Chennai,38,66,7,Sunny
+89,04-01-2024,Bengaluru,36,77,15,Cloudy
+348,15-01-2024,Bengaluru,37,62,7,Cloudy
+451,19-01-2024,Visakhapatnam,36,32,5,Sunny
+181,08-01-2024,Chennai,23,57,17,Rainy
+476,20-01-2024,Bengaluru,48,44,5,Partly Cloudy
+22,01-01-2024,Visakhapatnam,33,60,7,Cloudy
+77,04-01-2024,Visakhapatnam,32,51,10,Rainy
+381,16-01-2024,Vijayawada,29,49,6,Cloudy
